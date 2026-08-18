@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      /* p {
+        color: red;
+        font-size: 20px;
+
+        padding-left: 5px;
+        padding-right: 5px;
+        padding-bottom: 5px;
+        padding-top: 5px;
+      } */
+
+      /* 
+      CSS PROPERTIES
+      1. PADDING (left, right, bottom, top)
+        > Padding adds some additional space between the item and the parent element
+        > PADDING is the space within an ELEMENT
+      2. MARGIN (left, right, bottom, top)
+        > Margin is the space outside an ELEMENT
+      3. COLOR
+      4. BACKGROUND color
+      5. TEXT DECORATION
+        > text decoration is used to decorate or apply underline and other text effect directly to the text
+      
+      6. Text-transform
+      7. Border
+      8. Height
+      9. Max Height
+      10. Min Height
+      11. Width
+      12. Max width
+      13. Min width
+      14. display
+      15. opacity
+      16. text-align
+      17. background-image
+      */
+
+      /* 
+      CSS SYNTAX
+
+      p - Selector (HTML Element, Class, or ID)
+      {}  - Declaration
+
+      PROPERTIES
+
+      color - property
+      red - value
+
+      font-size - property
+      20px -value
+
+      */
+    </style>
+  </head>
+  <body>
+    <div>
+      <!-- 
+      GLOBAL CSS/STYLES - BROWSER DEFAULT CSS
+      -->
+      <!-- a -> have a text-decoration of underline -->
+      <a style="text-decoration: none" href="#">Pauls Link</a>
+      <a style="text-decoration: line-through" href="#">Daniels Link</a>
+
+      <p style="text-decoration: overline">Overline Text</p>
+      <p style="text-decoration: underline">Underline Text</p>
+    </div>
+
+    <div style="background-color: antiquewhite; padding: 1px">
+      <p
+        style="
+          display: block;
+          color: aliceblue;
+          background-color: blue;
+          margin: 10px;
+          /* margin: top, left, right, bottom */
+          /* margin-top: 20px;
+          margin-left: 5px;
+          margin-right: 20px;
+          margin-bottom: 10px; */
+
+          /* margin: 20px 50px; */
+          /* margin: top/bottom , left/right */
+        "
+      >
+        Margin ITEM
+      </p>
+    </div>
+    <div style="background-color: black">
+      <p style="background-color: blue; color: aliceblue; padding: 20px">
+        PADDING ITEM
+      </p>
+    </div>
+  </body>
+</html>

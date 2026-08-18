@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flex CSS</title>
+  </head>
+  <body>
+    <!-- CTRL + D -->
+    <div>Flex Box</div>
+    <!-- 
+    Display flex
+    - One dimension item list
+
+    - flex direction - use to decide the direction (x-axis) or (y-axis)
+    - default of flex-direction = row (other options: column)
+    -->
+    <div
+      style="
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+
+        background-color: blueviolet;
+        padding: 0.5rem;
+      "
+    >
+      <div style="flex: 3">
+        <button
+          style="width: 100%; background-color: rgb(200, 50, 50); color: #fff"
+        >
+          Cancel
+        </button>
+      </div>
+      <div style="flex: 9">
+        <button
+          style="width: 100%; background-color: rgb(100, 200, 50); color: #fff"
+        >
+          Proceed
+        </button>
+      </div>
+    </div>
+  </body>
+</html>

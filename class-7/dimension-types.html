@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      /* :root {
+        font-size: 10px;
+      } */
+
+      .rem-font {
+        font-size: 1rem;
+      }
+
+      @media screen and (min-width: 500px) {
+        /* :root {
+          font-size: 20px;
+        } */
+
+        .rem-font {
+          font-size: 2rem;
+        }
+      }
+      /*
+      19. flex (box model)
+      20. grid (box model)
+      18. background-image
+      15. border-radius
+      16. opacity
+      17. text-align
+      21. font-family
+      */
+    </style>
+  </head>
+  <body>
+    <!-- 
+    html rem = 16px (global font size)
+    -->
+    <p style="font-size: 12px" class="px-font">This is px font</p>
+
+    <div style="font-size: 20px">
+      <p style="font-size: 1em" class="em-font">This is em font</p>
+    </div>
+    <p class="rem-font">This is rem font</p>
+    <p style="font-size: 20%" class="percent-font">This is % font</p>
+    <div>
+      <div style="width: 50%"></div>
+    </div>
+  </body>
+</html>

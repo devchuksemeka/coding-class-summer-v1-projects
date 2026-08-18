@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS STYLING EXAMPLE</title>
+    <!-- 
+    STYLING TYPES
+    1. Inline CSS - Used to style an element using the style attribute
+    <p style="color:red;"></p>
+    2. Internal CSS - Within the same file but in the <head> tag
+    3. External CSS/Styline - These are imported css styles from another file
+    -->
+
+    <!-- INTERNAL STYLING -->
+    <style>
+      .pauls-class {
+        border: 2px solid yellow;
+        font-size: 24px;
+        font-weight: 800;
+      }
+    </style>
+    <!-- EXTERNAL STYLING -->
+    <link href="external.css" rel="stylesheet" />
+  </head>
+  <body>
+    <p style="color: red; font-size: 20px; font-weight: 800">
+      This is paragraph
+    </p>
+    <div class="pauls-class">This is a pauls class</div>
+    <div id="daniels-id">This is Daniels ID</div>
+  </body>
+</html>

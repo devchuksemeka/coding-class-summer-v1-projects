@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Login Page</title>
+  </head>
+  <body style="margin: 0">
+    <!-- vh - viewport height -->
+    <!-- vw - viewport width -->
+    <div
+      style="
+        background-image: url(&quot;bg-img.avif&quot;);
+        background-size: cover;
+        background-repeat: no-repeat;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: cornflowerblue;
+        height: 100vh;
+        padding: 20px;
+      "
+    >
+      <!--  -->
+      <div
+        style="
+          background-color: rgba(30, 10, 200, 0.5);
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          padding: 20px;
+          border-radius: 10px;
+          width: 100%;
+        "
+      >
+        <div
+          style="
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+          "
+        >
+          <div>
+            <img
+              src="cart-icon.png"
+              alt="Cart Icon"
+              style="width: 40px; height: 40px; /* opacity: 0-1 */ opacity: 0.5"
+            />
+          </div>
+
+          <input
+            style="
+              margin-bottom: 10px;
+              background-color: transparent;
+              border: 1px solid #fff;
+              color: #fff;
+              border-radius: 5px;
+              padding: 5px 10px;
+              font-size: 10px;
+            "
+            type="text"
+            placeholder="USERNAME"
+          />
+
+          <input
+            style="
+              margin-bottom: 10px;
+              background-color: transparent;
+              border: 1px solid #fff;
+              color: #fff;
+              border-radius: 5px;
+              padding: 5px 10px;
+              font-size: 10px;
+            "
+            type="password"
+            placeholder="PASSWORD"
+          />
+
+          <div style="width: 100%; margin-top: 10px">
+            <button
+              style="
+                width: 100%;
+                font-size: 10px;
+                border: 1px solid #fff;
+                border-radius: 5px;
+                padding: 5px 10px;
+                color: blue;
+              "
+            >
+              LOGIN
+            </button>
+            <label
+              style="
+                display: block;
+                font-size: 8px;
+                color: #fff;
+                text-align: right;
+                margin-top: 5px;
+              "
+              >Forget Password?</label
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grid CSS</title>
+  </head>
+  <body>
+    <div>GRID CSS</div>
+
+    <div
+      style="
+        background-color: chocolate;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+
+        /* gap: 0.5rem; */
+        /* row-gap: 0.5rem; */
+        /* column-gap: 0.5rem; */
+
+        padding: 0.5rem;
+      "
+    >
+      <div class="item1" style="background-color: aquamarine">Item 1</div>
+      <div class="item2" style="background-color: aquamarine">Item 2</div>
+      <div class="item3" style="background-color: aquamarine">Item 3</div>
+      <div class="item4" style="background-color: aquamarine">Item 4</div>
+      <div class="item5" style="background-color: aquamarine">Item 5</div>
+      <div class="item6" style="background-color: aquamarine">Item 6</div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      /* p {
+        color: red;
+        font-size: 20px;
+
+        padding-left: 5px;
+        padding-right: 5px;
+        padding-bottom: 5px;
+        padding-top: 5px;
+      } */
+
+      /*
+      CSS ATTRIBUTES
+      1. PADDING (left, right, bottom, top) ✅
+        > Padding adds some additional space between the item and the parent element
+        > PADDING is the space within an ELEMENT
+      2. MARGIN (left, right, bottom, top) ✅
+        > Margin is the space outside an ELEMENT
+      3. color
+      4. background color
+      5. TEXT DECORATION ✅
+        > text decoration is used to decorate or apply underline and other text effect directly to the text
+      
+      6. Text-transform ✅
+      7. Border  ✅
+      8. Overflow  ✅
+      8. Height (Max / Min)  ✅
+      11. Width (Max / Min )  ✅
+      14. display (block and none)  ✅
+      15. border-radius
+      16. opacity
+      17. text-align
+      18. background-image
+      19. flex (box model)
+      20. grid (box model)
+      */
+    </style>
+  </head>
+  <body>
+    <h2 style="font-size: 14px">Demo CSS</h2>
+
+    <div style="border: 1px dashed pink; padding: 5px; display: none">
+      <span style="font-size: 12px">Text Transform Examples</span>
+      <div style="height: 1px; background-color: black"></div>
+      <!-- 
+      change a text casing. 
+      Change a lowercase to uppercase, from uppercase to lowercase and vise-versa
+      -->
+      <p style="text-transform: lowercase">LOWERCASE</p>
+      <p style="text-transform: uppercase">uppercase</p>
+      <p style="text-transform: capitalize">title case</p>
+    </div>
+
+    <div
+      style="
+        display: none;
+        border: 1px dashed pink;
+        padding: 5px;
+        margin-top: 2px;
+      "
+    >
+      <span style="font-size: 12px">BORDER Examples</span>
+      <div style="height: 1px; background-color: black"></div>
+
+      <div
+        style="
+          margin-top: 6px;
+          /* border: width style color */
+          /* border: 1px groove red; */
+
+          /* border: style */
+          /* border: solid; */
+          /* border: 4px solid black */
+
+          /* NO DEFAULT */
+          border-style: solid;
+          /* border-style: dashed; */
+          /* border-style: dotted; */
+          /* border-style: double; */
+          /* border-style: groove; */
+          /* border-style: ridge; */
+
+          /* DEFAULT WIDTH = 4px */
+          /* border-width: 1px; */
+
+          /* DEFAULT IS BLACK*/
+          /* border-color: red; */
+        "
+      >
+        <span>Hello how are you?</span>
+      </div>
+    </div>
+    <div style="border-style: double; margin-top: 6px">
+      <span style="font-size: 12px">HEIGHT/WIDTH Examples</span>
+      <div style="height: 2px; background-color: black"></div>
+
+      <!-- 
+      height or width by = % or px or rem
+
+      max/min width & max/min height
+      -->
+      <br />
+      <div style="border: solid">
+        <div style="height: 40px; width: 200px; display: none">
+          <span>Hello My name is John</span>
+        </div>
+
+        <div
+          style="
+            border-style: dotted;
+            min-height: 40px;
+            /* min-height = the minimum height of an element */
+
+            max-height: 90px;
+            /* max-height=  the highest height */
+
+            overflow-y: scroll;
+          "
+        >
+          <span>Hello</span>
+          <p>I want to ensure we can experiment</p>
+          <h6>I am h6</h6>
+          <h5>I am h5</h5>
+        </div>
+
+        <div
+          style="
+            border-style: dotted;
+
+            min-width: 40px;
+            /* min-width = the minimum width of an element */
+
+            max-width: 300px;
+            /* max-height=  the highest height */
+
+            overflow-x: auto;
+            white-space: nowrap;
+          "
+        >
+          <span> I want to ensure we can experiment </span>
+        </div>
+      </div>
+
+      <br />
+    </div>
+  </body>
+</html>

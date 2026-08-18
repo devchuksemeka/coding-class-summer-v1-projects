@@ -1,0 +1,112 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Form</title>
+  </head>
+  <body>
+    <p>This is a Student form</p>
+    <!-- div tag is a box or contain element -->
+    <div>
+      <!-- form tag is a parent tag for forms -->
+
+      <form>
+        <div>
+          <label>First Name</label>
+          <input placeholder="Enter first name" />
+        </div>
+        <div>
+          <label>Last Name</label>
+          <input placeholder="Enter last name" />
+        </div>
+        <div>
+          <label>Email</label>
+          <input type="email" required placeholder="Enter email" />
+        </div>
+        <div>
+          <label>Phone</label>
+          <input placeholder="Enter phone" />
+        </div>
+
+        <div>
+          <label>Gender</label>
+          <div>
+            <div>
+              <input type="radio" value="Male" name="gender" />
+              <label>Male</label>
+            </div>
+
+            <div>
+              <input type="radio" value="Female" name="gender" />
+              <label>Female</label>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <label>Favorite Colors</label>
+          <div>
+            <div>
+              <input type="checkbox" value="Red" name="colors" />
+              <label>Red</label>
+            </div>
+
+            <div>
+              <input type="checkbox" value="Blue" name="colors" />
+              <label>Blue</label>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <label>What is your Country?</label>
+          <div>
+            <select>
+              <option>Nigeria</option>
+              <option>England</option>
+              <option>Ireland</option>
+              <option>Norway</option>
+              <option>USA</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label>1 + 1 = </label>
+          <input type="number" required placeholder="Enter answer of 1+1" />
+        </div>
+
+        <!-- NEW FIELD 1: Date Input -->
+        <div>
+          <label>Date of Birth</label>
+          <input type="date" name="dob" />
+        </div>
+
+        <!-- NEW FIELD 2: Multi-line Textarea -->
+        <div>
+          <label>Bio / Short Note</label>
+          <br />
+          <textarea
+            rows="3"
+            cols="30"
+            placeholder="Tell us about yourself..."
+          ></textarea>
+        </div>
+
+        <!-- NEW FIELD 3: File Input -->
+        <div>
+          <label>Upload Student ID or Photo</label>
+          <input type="file" name="student_id" />
+        </div>
+
+        <div>
+          <button type="submit">Submit</button>
+        </div>
+      </form>
+
+      <!-- CTRL + / -->
+      <!-- inline tags and block tags -->
+      <!-- inline tag - is a tag that does not break 
+        to the next line automatically -->
+    </div>
+  </body>
+</html>
