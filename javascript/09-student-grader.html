@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Student Grader App</h2>
+    <form id="scoreForm">
+      <div>
+        <label>Maths</label>
+        <input type="number" name="maths" required placeholder="Enter Score" />
+        / 100
+      </div>
+      <div>
+        <label>English</label>
+        <input
+          type="number"
+          name="english"
+          required
+          placeholder="Enter Score"
+        />
+        / 100
+      </div>
+      <div>
+        <label>Science</label>
+        <input
+          type="number"
+          name="science"
+          required
+          placeholder="Enter Score"
+        />
+        / 100
+      </div>
+      <div>
+        <label>History</label>
+        <input
+          type="number"
+          name="history"
+          required
+          placeholder="Enter Score"
+        />
+        / 100
+      </div>
+
+      <div>
+        <button type="submit">Grade Student</button>
+      </div>
+      <div>Total Expected Score: 400
+      <div>Student grade: <span class="student-grade"></span></div>
+      <div>Performance: <span class="student-perf-review"></span></div>
+    </form>
+
+    <script src="09-student-grader.js"></script>
+  </body>
+</html>
