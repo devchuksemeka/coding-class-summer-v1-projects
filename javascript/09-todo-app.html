@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+
+    <style>
+      header {
+        display: flex;
+        justify-content: space-between;
+        border-bottom: 1px solid gray;
+      }
+
+      .profile-logo {
+        height: 24px;
+        width: 24px;
+        background-color: aquamarine;
+        border-radius: 12px;
+        border: 1px solid palevioletred;
+      }
+
+      .create-task-container {
+        margin: 4px 0;
+        display: flex;
+        flex-direction: column;
+        gap: 0.25rem;
+      }
+
+      .task-textarea {
+        font-size: 0.75rem;
+        padding: 0.5rem;
+      }
+
+      .add-btn-container {
+        display: flex;
+        /* justify-content: right; */
+      }
+      .add-task-btn {
+        background-color: rgb(10, 100, 200);
+        border: unset;
+        color: white;
+        font-size: 0.75rem;
+        padding: 0.5rem;
+      }
+
+      .task-list-content {
+        border: 1px solid black;
+        border-radius: 8px;
+        padding: 0.5rem;
+      }
+
+      .task-list-item {
+        display: flex;
+        gap: 0.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>Todo App</div>
+      <div>
+        <div class="profile-logo"></div>
+      </div>
+    </header>
+    <main>
+      <div>Welcome back, Mike</div>
+      <div class="create-task-container">
+        <div>Create a task for today</div>
+        <div>
+          <textarea
+            class="task-textarea"
+            placeholder="Enter your task here"
+            rows="3"
+          ></textarea>
+        </div>
+        <div class="add-btn-container">
+          <button class="add-task-btn">Add Task</button>
+        </div>
+      </div>
+      <section class="task-list-section">
+        <div class="task-list-header">Here are all your task</div>
+        <div class="task-list-content">
+          <li class="task-list-item">
+            <div>
+              <input type="checkbox" />
+            </div>
+            <div>Task 1</div>
+          </li>
+          <li class="task-list-item">
+            <div>
+              <input type="checkbox" />
+            </div>
+            <div>Task 2</div>
+          </li>
+          <li class="task-list-item">
+            <div>
+              <input type="checkbox" />
+            </div>
+            <div>Task 3</div>
+          </li>
+          <li class="task-list-item">
+            <div>
+              <input type="checkbox" />
+            </div>
+            <div>Task 4</div>
+          </li>
+          <li class="task-list-item">
+            <div>
+              <input type="checkbox" />
+            </div>
+            <div>Task 5</div>
+          </li>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

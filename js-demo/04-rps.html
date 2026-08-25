@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      .result-container {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>Rock Paper Scissor Game</h3>
+    <form
+      id="rpsForm"
+      style="display: flex; flex-direction: column; gap: 0.5rem"
+    >
+      <div>
+        <select name="playerOption">
+          <option value="">Select Option</option>
+          <option value="Rock">Rock</option>
+          <option value="Paper">Paper</option>
+          <option value="Scissor">Scissor</option>
+        </select>
+      </div>
+      <div>
+        <button type="submit">Play</button>
+      </div>
+
+      <div class="result-container">
+        <div>
+          <span>Computer picks: </span><span class="computer-value"></span>
+        </div>
+        <div><span>Winner: </span><span class="winner-span"></span></div>
+      </div>
+    </form>
+
+    <script>
+      const form = document.getElementById("rpsForm");
+
+      const getRandomItem = (array) => {
+        const item = array[Math.floor(Math.random() * array.length)];
+        return item;
+      };
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const formData = new FormData(e.target);
+
+        const playerSelectedOption = formData.get("playerOption");
+
+        const listOfItems = ["Rock", "Paper", "Scissor"];
+
+        const computerValue = getRandomItem(listOfItems);
+
+        const resultContainer = document.querySelector(".result-container");
+
+        if (!playerSelectedOption) {
+          alert("Player must select an option!");
+          return;
+        }
+        resultContainer.style.display = "block";
+
+        const computerPickSpan = document.querySelector(".computer-value");
+
+        computerPickSpan.innerHTML = computerValue;
+
+        let winner = "";
+
+        if (playerSelectedOption === computerValue) {
+          winner = "No Winner";
+        }
+
+        if (playerSelectedOption === "Rock") {
+          if (computerValue === "Paper") {
+            winner = "Computer";
+          }
+
+          if (computerValue === "Scissor") {
+            winner = "You";
+          }
+        }
+
+        if (playerSelectedOption === "Scissor") {
+          if (computerValue === "Paper") {
+            winner = "You";
+          }
+
+          if (computerValue === "Rock") {
+            winner = "Computer";
+          }
+        }
+
+        if (playerSelectedOption === "Paper") {
+          if (computerValue === "Scissor") {
+            winner = "Computer";
+          }
+
+          if (computerValue === "Rock") {
+            winner = "You";
+          }
+        }
+
+        const winnerSpan = document.querySelector(".winner-span");
+        winnerSpan.innerHTML = winner;
+
+        if (winner === "Computer") {
+          winnerSpan.style.color = "red";
+        }
+
+        if (winner === "You") {
+          winnerSpan.style.color = "green";
+        }
+
+        if (winner === "No Winner") {
+          winnerSpan.style.color = "purple";
+        }
+      });
+    </script>
+  </body>
+</html>

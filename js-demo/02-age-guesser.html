@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h3>Age Guesser</h3>
+
+    <form id="gameForm" style="display: flex; gap: 0.5rem">
+      <input name="age" type="number" required placeholder="Enter your age" />
+      <button type="submit">Guess</button>
+    </form>
+
+    <script>
+      const form = document.getElementById("gameForm");
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const formData = new FormData(e.target);
+
+        const ageValue = formData.get("age");
+
+        const ageNumber = Number(ageValue);
+
+        // If-Else Conditional Logic
+        // Kid, Teen, Grown-Up
+
+        // 0-12 => Kid
+        // 13 - 19 -> Teen
+        // Above 19 -> Grown-up
+
+        if (ageNumber > 0 && ageNumber <= 12) {
+          alert("You are a kid");
+        }
+
+        if (ageNumber > 12 && ageNumber <= 19) {
+          alert("You are a Teen");
+        }
+
+        if (ageNumber > 19) {
+          alert("You are Grown Up, Leave here");
+        }
+      });
+    </script>
+  </body>
+</html>
