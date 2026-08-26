@@ -65,54 +65,28 @@
     </header>
     <main>
       <div>Welcome back, Mike</div>
-      <div class="create-task-container">
+      <!-- div -> form (control form field) -->
+      <form id="taskForm" class="create-task-container">
         <div>Create a task for today</div>
         <div>
           <textarea
             class="task-textarea"
             placeholder="Enter your task here"
             rows="3"
+            name="task"
           ></textarea>
         </div>
         <div class="add-btn-container">
-          <button class="add-task-btn">Add Task</button>
+          <button type="submit" class="add-task-btn">Add Task</button>
         </div>
-      </div>
+      </form>
       <section class="task-list-section">
         <div class="task-list-header">Here are all your task</div>
-        <div class="task-list-content">
-          <li class="task-list-item">
-            <div>
-              <input type="checkbox" />
-            </div>
-            <div>Task 1</div>
-          </li>
-          <li class="task-list-item">
-            <div>
-              <input type="checkbox" />
-            </div>
-            <div>Task 2</div>
-          </li>
-          <li class="task-list-item">
-            <div>
-              <input type="checkbox" />
-            </div>
-            <div>Task 3</div>
-          </li>
-          <li class="task-list-item">
-            <div>
-              <input type="checkbox" />
-            </div>
-            <div>Task 4</div>
-          </li>
-          <li class="task-list-item">
-            <div>
-              <input type="checkbox" />
-            </div>
-            <div>Task 5</div>
-          </li>
+        <div id="taskListContainer" class="task-list-content">
+          Oh! You do not have any task today
         </div>
       </section>
     </main>
+    <script src="09-todo-app.js"></script>
   </body>
 </html>
