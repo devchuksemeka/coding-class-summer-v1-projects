@@ -9,14 +9,6 @@ if (todo_tasks) {
 }
 
 prepareTaskList();
-//
-// Assessment
-// Read more on Array functions (push(), pop(), splice(), split() - etc)
-// Read more on Array Indexes
-// What is Localstorage and How to store data in the localstorage
-// What is function and how to create a function in javascript
-// Read more on javascrip objects and how to manipulate objects in javascripts (eg - access a value, change a value)
-// Read more on using objects in Javascript Array
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
@@ -27,15 +19,6 @@ form.addEventListener("submit", (event) => {
   const new_task = form_data.get("task");
   const is_task_checked = form_data.getAll("is_task_checked");
 
-  console.log(
-    JSON.stringify(
-      {
-        is_task_checked,
-      },
-      null,
-      2,
-    ),
-  );
   tasks.push(new_task);
 
   prepareTaskList();
@@ -52,17 +35,28 @@ function prepareTaskList() {
 
   for (let index = 0; index < tasks.length; index++) {
     // execute this block if count is less than total array length
-    const task = tasks[index];
+    let todo = tasks[index];
+    let task_text = todo;
+    let is_checked = false;
+    if (typeof todo === "object") {
+      task_text = todo.task;
+      is_checked = todo.is_checked;
+    }
     taskHTMLContent = `${taskHTMLContent}
-      <li class="task-list-item" id="taskListItem-${index}">
+      <li 
+       class="task-list-item" 
+       id="taskListItem-${index}" 
+       style="${is_checked ? "text-decoration:line-through; opacity: .6" : ""}"
+      >
         <div>
           <input 
             id="task-checkbox-${index}"
             type="checkbox"
             name="is_task_checked"
+            ${Boolean(is_checked) ? "checked" : ""}
           />
         </div>
-        <div>${task}</div>
+        <div>${task_text}</div>
       </li>
     `;
   }
@@ -77,19 +71,44 @@ taskListContainer.addEventListener("change", (event) => {
 
     const index = Number(checkbox_id.replace("task-checkbox-", ""));
     const is_checked = checkbox.checked;
-    const checkbox_text = tasks[index];
+    const checkbox_item = tasks[index];
 
     const listItem = document.getElementById(`taskListItem-${index}`);
 
     if (is_checked) {
       listItem.style.textDecoration = "line-through";
+      listItem.style.opacity = 0.6;
     } else {
       listItem.style.textDecoration = "none";
+      listItem.style.opacity = 1;
     }
 
-    // console.log("This is the index", index);
-    console.log(
-      "The task: " + checkbox_text + " checked value is: " + is_checked,
-    );
+    if (typeof checkbox_item === "string") {
+      const new_task_item = {
+        task: checkbox_item,
+        is_checked,
+      };
+
+      tasks[index] = new_task_item;
+    } else {
+      const new_task_item = {
+        ...tasks[index],
+        is_checked,
+      };
+      tasks[index] = new_task_item;
+    }
+
+    window.localStorage.setItem("todo_tasks", JSON.stringify(tasks));
   }
 });
+
+// const arry = ["Wash the dish", "Cleanup", "Dispose the trash"];
+
+// const arry1 = [
+//   {
+//     is_checked: true,
+//     task: "Wash the dish",
+//   },
+//   "Cleanup",
+//   "Dispose the trash",
+// ];
